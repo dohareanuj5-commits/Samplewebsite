@@ -1,0 +1,6 @@
+{
+  "name": "Auren Dental Studio",
+  "description": "Auren Dental Studio — Where every smile is understood. Thoughtful dentistry in Jaipur, Rajasthan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
